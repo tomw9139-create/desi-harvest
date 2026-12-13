@@ -1,0 +1,111 @@
+{
+  "title": "Desi Harvest",
+  "language": [
+    "en"
+  ],
+  "hook": "Cultivate sunlit farms drive tractors",
+  "game_overview": "Guide Tariq across a 5x sunlit valley with an enterable farmhouse, Chakki mill, leafy Royal Garden, waterfall, beach harbor, and Grand Desi Bazaar.",
+  "artstyle": "low-poly",
+  "genre": "action_adventure",
+  "winning_condition": "Grow your valley estate across Levels 1 to 20+ by harvesting Vegetables, Wheat (Gandum), and orchard fruits, selling produce at the Farm Market, unlocking all 3 fields and the rideable stable horse, and reaching Master Farmer Level 20+.",
+  "losing_condition": "Open-ended progressive farming adventure with continuous 9-minute Day/Night cycles (5-minute sunlit Day and 4-minute starry Night); players can save or start a New Game anytime from the Game Menu.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "W / A / S / D or Arrow Keys / Touch: Left-thumb floating stick (analog)",
+      "action": "Walk across the farm, drive the tractor (Lv.8+), or ride the unlocked valley horse (Lv.8+)."
+    },
+    {
+      "input": "Mouse Drag or Q / R / Touch: Drag on open screen space",
+      "action": "Smoothly orbit and look around the third-person camera."
+    },
+    {
+      "input": "Spacebar / F / Touch: Right-thumb Action button (tap)",
+      "action": "Use equipped tool on plots or fruit trees, scoop river water, sleep at farmhouse (Lv.4), cast fishing line (Lv.10), feed animals, unlock upgrades, or open shops."
+    },
+    {
+      "input": "Shift / J / On-screen Jump button (tap)",
+      "action": "Jump cleanly over low farm terrain and obstacles."
+    },
+    {
+      "input": "E / V / Touch: Right-thumb Drive/Ride button (tap)",
+      "action": "Enter/exit the farm tractor (Lv.8+) or mount/dismount the unlocked horse (Lv.8+)."
+    },
+    {
+      "input": "1 / 2 / 3 / 4 / Touch: Bottom-center tool bar (tap)",
+      "action": "Switch between Hoe/Plow, Seeds/Sow, Water/Water, and Sickle/Cut."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "The 3D valley renders 100% full-bleed edge-to-edge (100dvh) with zero black bars behind a sleek floating translucent mobile HUD. Compact frosted pill badges along the top display balance, Tariq's Level with an inline XP bar, Day/Time/Weather, Water/Mount, Bag count, and Auto-Saved status, with the top-right Menu button padded clear of browser fullscreen controls. Directly below on the top-left sits a live circular radar minimap showing real 3D terrain, compact landmark markers, Tariq's rotating facing arrow, a pulsing Forest Cat marker (with an edge-clamped directional pointer chevron when the cat is outside radar range), and a live current location label—tapping opens an interactive expanded Valley Map with Zoom In, Zoom Out, Find Cat, Find Tariq, Full Valley, and drag-to-pan controls. At the start of each level, a non-blocking Level Briefing card outlines the level's tasks and guidance while a tappable objective pill highlights the active next step.",
+      "summary": "Full-bleed 100dvh viewport with top HUD pills, live circular minimap with edge-clamped Forest Cat indicator & zoomable Find Cat map, Level-Start Briefings, and two-thumb mobile controls."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Naturalistic Valley Visual Fidelity: Rich layered 3D models and shared procedural PBR color + bump textures (woven khaddar fabric, animal fur/wool/scales, furrowed tree bark, dappled organic leaf clusters, tilled loam soil, wind-rippled beach sand, stratified riverbank earth, and craggy mountain rock) paired with 3-point sunlit/cool-rim outdoor lighting and crisp soft PCF shadows at ~60 FPS. 2. Solid Physicality: Every house, fence, tree, tractor chassis, and mountain wall uses solid non-pass-through collision bodies. 3. Smooth Mobile Ergonomics: Full-bleed edge-to-edge presentation with zero overlapping controls, capped pixel ratio (1.5), instanced foliage, and WebGL context-loss recovery. 4. Studio Polish: Opens with an Aon Games branded loading screen and smooth aerial intro or continue camera glide.",
+      "summary": "Textured naturalistic 3D models & PBR terrain detail, 3-point lighting with soft shadows, tactile farming, and smooth ~60 FPS mobile stability."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Players guide Tariq starting at Level 1 with 60 Coins through a hands-on step-by-step Level 1 Guided Tutorial (Plow -> Sow -> Water -> Harvest -> Sell with 3D target markers and highlighted buttons), then transition to self-directed Level 2 to 20+ play with the top mission checklist. Features 1:1 real-time 5-minute Day / 4-minute Night cycles, Farmhouse Sleep sunrise time-lapse animation (Lv.4+), 45s crops, 1.5m cow/dairy processing, 2m fruit trees, balanced 50/60/70 Coin payouts, 3-5 Coin rat scare rewards, 2 Forest Guard Cats spawning exclusively at Level 3, complete lock-board removal once unlocked, celebratory level-up animations on every level, a realistic Riverbank Stone & Timber Chakki Watermill (Lv.14), Lv.16 Circular Fruit Bagh, Lv.18 Mountain Mining Tunnel, Lv.20 Grand Desi Bazaar, and post-Lv.20 20,000-coin Ancient Mystery Ruins. Progress auto-saves exclusively upon passing/completing each level (showing the top Auto-Saved badge), with manual Save Game and reliable multi-layer resume.",
+      "summary": "Level 1 guided tutorial to Lv.2+ self-play, Riverbank Chakki Watermill, level-completion-only auto-save with reliable exact-state resume, and every-level celebrations."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Distinct Field Crops & Level 2+ Batch Farming: Field 1 grows Vegetables (Carrots, Cabbage, Tomatoes — 50 Coins), Field 2 grows Golden Wheat / Gandum (60 Coins), and Field 3 across the river grows distinct Golden Corn (Makai, 65 Coins) and Sugarcane (Ganna, 65 Coins). Starting at Level 2, players unlock a toggleable Multi / 1x Batch Farming mode (tool bar or B key) that applies Hoe, Seeds, Water, or Sickle across eligible nearby field tiles alongside 5 collaborative field-working farmhand NPCs. 2. Two Forest Guard Cats Exclusively at Level 3+: ZERO cats appear in Levels 1-2; at Level 3, 2 distinct cats spawn in the forest (Sheru & Mitu) with minimap/map markers. 3. Balanced Payouts & Rat Rewards: 50/60/65/70 Coins for produce and 3-5 Coins for scaring crop rats. 4. True 1:1 Real-Time Clock, Sunrise Sleep, Clean Unlocks & Every-Level Celebrations.",
+      "summary": "Distinct field crops (Vegetables, Wheat, Corn & Sugarcane), Lv.2+ Multi-Plot Batch Farming, active farmhand NPCs, 2 Lv.3-only Guard Cats, balanced payouts, 1:1 clock & sunrise sleep."
+    },
+    {
+      "title": "3D Camera & Movement Alignment",
+      "content": "3D Coordinate System: Standard Three.js right-handed space (+Y Up, +X Right, -Z Forward). Camera Perspective: Third-person follow camera (52 deg landscape, gently capped at 60 deg with smooth pullback on portrait phones so there is zero vertical fisheye distortion and zero black letterbox bars) smoothly tracking the farmer, tractor, or unlocked valley horse with open-screen touch/mouse drag-to-look.",
+      "summary": "Balanced natural-FOV third-person follow camera avoiding vertical stretching across mobile portrait and landscape screens."
+    },
+    {
+      "title": "3D Scene & Environment Structure",
+      "content": "World Topography & Visuals: 5x expanded sunlit valley keeping every landmark intact (enterable farmhouse, shifted fenced fields with open entryways and clear beach path, walkable Animal & Dairy Farm, earth-banked river with 12-water refill system, waterfall, arched bridge, Lv.16 Circular Fruit Bagh, Lv.18 Mountain Mining Tunnel, Forest Camp, both sunken murky lakes with crocodile & lion rescue, sealed Lv.20 Grand Desi Bazaar, and post-Lv.20 Ancient Mystery Ruins). The Royal Garden & Giant Rotating Ferris Wheel is shifted +12m further back East to open a spacious sunlit meadow beside Field 3 and the northern mining road. The realistic Stone & Timber Desi Chakki Watermill (Lv.14) sits cleanly on the farming/fields side West riverbank with zero obstructing trees or rocks around it, dipping its rotating wooden waterwheel directly into the flowing river water with animated splash ripples while its courtyard and path open straight onto the farm side.",
+      "summary": "5x sunlit valley with Royal Garden shifted back for spacious meadows, Farm-Side Riverbank Chakki Watermill with wheel turning directly in the river, distinct field crops & mobile-safe PBR water."
+    },
+    {
+      "title": "Characters & Animals",
+      "content": "Main Character Tariq is cleanly shaven with natural sculpted proportions, woven khaddar kurta/shalwar textures, deep-emerald gold-piped waistcoat, folded shoulder chadar, brass buckle, and gold-banded pagri, joined by 5 collaborative field-working farmhand NPCs tending crops across Fields 1-3 plus lively village, orchard, garden, bazaar, and coastal NPCs. Horses, Zebu cows, buffaloes, goats, curly-fleece sheep, layered-plumage hens, village dogs, two Level-3-only Farm Guard Cats, rabbits, field rats, armored crocodile, lion, and glossy banded snakes feature natural textures and grounded shadows.",
+      "summary": "Clean-shaven natural Tariq, 5 active collaborative field-working farmhands, detailed horses, Zebu cows, curly-wool sheep, 2 Lv.3-only Guard Cats, and lifelike wild animals."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Level 1 runs a complete interactive step-by-step guided tutorial with a pulsing 3D golden beacon, directional ground arrow, active step banner, and highlighted tool/action buttons; from Level 2 onward, the compact top mission checklist and level-start briefings support self-directed play. Floating countdown timer pins above growing crops (45s), regrowing fruit trees (2m), and fed cows, chickens, and sheep (1m 30s) appear strictly when Tariq walks close/nearby and stay hidden from afar, keeping the open valley view clean.",
+      "summary": "Level 1 interactive guided tutorial (3D beacons & highlighted buttons), Level 2+ self-play checklist, and proximity-only floating countdown pins above crops, trees, and animals."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation Juice: Farmer tool-swing animation, subtle tractor chassis tilt on turns, and smooth camera orbit damping. State Change Juice: Crops visibly grow through staged 3D sprout-to-golden-stalk meshes, watered plots darken richly, and entering the river triggers buoyant splash rings. Impact Juice: Harvesting erupts golden grain particles with ascending chime SFX, plowing kicks up soil clods, and hitting solid boundaries gives a firm thud without clipping.",
+      "summary": "Tactile soil bursts, water ripples, tractor rumble, and synthesized Web Audio feedback."
+    },
+    {
+      "title": "Accessibility & Audio",
+      "content": "Independent Settings toggles separate Background Music / Song (silent when OFF) from realistic Game & Environment SFX. Synthesized Web Audio features surface-aware footsteps (grass, dirt, wood, sand, stone), tactile farming tools (earthy hoe plowing, seed scattering, liquid water pouring, sickle crop slicing), metallic coin clinks, dual-formant realistic animal voices (cow, buffalo, goat, sheep, hen, dog, horse, cat, lion, varied valley songbirds), dawn rooster crow, rolling coastal ocean surf, waterfall cascade, river flow, and light rain showers.",
+      "summary": "Surface-aware footsteps, realistic hoe/seed/water/sickle farming SFX, dual-formant animal voices, morning rooster crow, rolling ocean surf, waterfall & independent audio toggles."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Branded Aon Games Loading Screen (stylized farming banner + smooth progress bar) -> Desi Harvest Start Overlay -> Active 3D Valley Gameplay (Seasons 1-3) -> Season Complete / Victory / Dusk Timeout overlays with full restart, level retry, and Playground SDK progression integration.",
+      "summary": "Aon Games loading transition, title screen, 3 harvest seasons, pause menu, and save/resume flow."
+    }
+  ]
+}
